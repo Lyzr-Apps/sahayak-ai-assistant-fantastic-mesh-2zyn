@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+    {"id": "orchestrator_agent", "type": "Agent", "label": "Orchestrator Agent", "nodeCategory": "agent"},
+    {"id": "eligibility_agent", "type": "Agent", "label": "Eligibility Agent", "nodeCategory": "agent"},
+    {"id": "missed_benefits_agent", "type": "Agent", "label": "Missed Benefits Agent", "nodeCategory": "agent"},
+    {"id": "life_event_agent", "type": "Agent", "label": "Life Event Agent", "nodeCategory": "agent"},
+    {"id": "scam_detector_agent", "type": "Agent", "label": "Scam Detector Agent", "nodeCategory": "agent"},
+    {"id": "document_readiness_agent", "type": "Agent", "label": "Document Readiness Agent", "nodeCategory": "agent"},
+    {"id": "scheme_comparison_agent", "type": "Agent", "label": "Scheme Comparison Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Response Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "orchestrator_agent"},
+    {"source": "orchestrator_agent", "target": "eligibility_agent"},
+    {"source": "orchestrator_agent", "target": "missed_benefits_agent"},
+    {"source": "orchestrator_agent", "target": "life_event_agent"},
+    {"source": "orchestrator_agent", "target": "scam_detector_agent"},
+    {"source": "orchestrator_agent", "target": "document_readiness_agent"},
+    {"source": "orchestrator_agent", "target": "scheme_comparison_agent"},
+    {"source": "eligibility_agent", "target": "output_node"},
+    {"source": "missed_benefits_agent", "target": "output_node"},
+    {"source": "life_event_agent", "target": "output_node"},
+    {"source": "scam_detector_agent", "target": "output_node"},
+    {"source": "document_readiness_agent", "target": "output_node"},
+    {"source": "scheme_comparison_agent", "target": "output_node"}
+  ]
+}

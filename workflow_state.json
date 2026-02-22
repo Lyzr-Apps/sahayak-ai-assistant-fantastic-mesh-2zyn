@@ -1,0 +1,44 @@
+{
+  "agents": {
+    "orchestrator": {
+      "agent_id": "699aa9f3475732710b060c05",
+      "name": "Orchestrator Agent",
+      "type": "manager"
+    },
+    "eligibility": {
+      "agent_id": "699aa9dbadf9a88c8206a7a2",
+      "name": "Eligibility Agent",
+      "type": "sub-agent"
+    },
+    "missed_benefits": {
+      "agent_id": "699aa9db6b741ba976f4aa12",
+      "name": "Missed Benefits Agent",
+      "type": "sub-agent"
+    },
+    "life_event": {
+      "agent_id": "699aa9dc67b05aafe128489c",
+      "name": "Life Event Agent",
+      "type": "sub-agent"
+    },
+    "scam_detector": {
+      "agent_id": "699aa9dc7984fa1c3c4991b3",
+      "name": "Scam Detector Agent",
+      "type": "sub-agent"
+    },
+    "document_readiness": {
+      "agent_id": "699aa9dc6b741ba976f4aa14",
+      "name": "Document Readiness Agent",
+      "type": "sub-agent"
+    },
+    "scheme_comparison": {
+      "agent_id": "699aa9dd6b741ba976f4aa16",
+      "name": "Scheme Comparison Agent",
+      "type": "sub-agent"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699aa99ae12ce16820313178",
+    "name": "sahayak_schemes_kb",
+    "rag_name": "sahayakschemeskbtyck"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Orchestrator Agent",
+  "agent_id": "699aa9f3475732710b060c05",
+  "description": "Central router that classifies user intent and routes queries to specialized sub-agents, handles multilingual translation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "intent": "string",
+    "language_detected": "string",
+    "routed_to": "string",
+    "response_data": "string",
+    "translated_response": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "intent": "sample string",
+    "language_detected": "sample string",
+    "routed_to": "sample string",
+    "response_data": "sample string",
+    "translated_response": "sample string",
+    "summary": "sample string"
+  }
+}
